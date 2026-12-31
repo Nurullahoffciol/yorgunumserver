@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:route*",
+      "destination": "/api/server.js?route=:route*"
+    }
+  ]
+}
